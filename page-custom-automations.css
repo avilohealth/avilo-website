@@ -1,0 +1,12 @@
+
+html{scroll-behavior:smooth}body{margin:0;background:#fff;font-family:'Geist','Plus Jakarta Sans',system-ui,sans-serif;color:#475569;-webkit-font-smoothing:antialiased}*{box-sizing:border-box}
+a{color:#0B7A70}a:hover{color:#0D9488}
+@media (max-width:860px){.lp-split{grid-template-columns:minmax(0,1fr) !important;gap:28px !important}.lp-sec{padding-top:64px !important}}
+@media (max-width:640px){.lp-sec{padding-left:16px !important;padding-right:16px !important;padding-top:56px !important}#cta{padding-bottom:56px !important}.lp-hero{padding:104px 16px 0 !important}.lp-hero h1{font-size:clamp(40px,11.5vw,50px) !important;line-height:1.04 !important}.lp-eyebrow{display:none !important}.lp-hero-sub{font-size:1rem !important}.lp-btns{flex-direction:column;align-items:center !important;gap:10px !important;margin-top:26px !important}.lp-btns > a{width:100%;max-width:300px;height:50px !important;font-size:15px !important;justify-content:center}.lp-btns > a:first-child{padding:0 8px 0 22px !important;justify-content:space-between}.lp-board{margin-top:36px !important;border-radius:22px 22px 0 0 !important;padding:16px 12px 0 !important}.lp-board-row{padding-left:14px !important;padding-right:14px !important;font-size:13px !important}.lp-board-tag{display:none !important}.lp-grid{grid-template-columns:minmax(0,1fr) !important;gap:12px !important}.lp-card{padding:20px !important}.lp-feat{border-radius:20px !important}.lp-quote{font-size:1.3rem !important}.lp-fig{border-radius:22px !important}.lp-steps{grid-template-columns:minmax(0,1fr) !important;gap:12px !important;background:transparent !important;border-radius:0 !important;overflow:visible !important}.lp-steps > div{background:#F4F7F7;border-radius:20px;box-shadow:none !important;padding:22px 20px !important}.lp-cta{border-radius:22px !important;padding:44px 20px !important}.lp-cta > a{width:100%;justify-content:space-between}}
+@media (hover:none){.lp-card:hover{transform:none !important;box-shadow:none !important}}
+
+/* hover states lifted out of style-hover attributes */
+.ca-hv1:hover{background:#0B7A70;transform:translateY(-1px)}
+.ca-hv2:hover{border-color:#0D9488}
+.ca-hv3:hover{background:#fff;border-color:#9FD9D0;transform:translateY(-6px);box-shadow:0 0 0 4px rgba(77,217,192,.16),0 22px 48px -18px rgba(13,148,136,.5)}
+.ca-hv4:hover{border-color:#0D9488;transform:translateY(-6px);box-shadow:0 0 0 4px rgba(77,217,192,.16),0 22px 48px -18px rgba(13,148,136,.5)}

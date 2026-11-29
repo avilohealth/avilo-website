@@ -112,3 +112,6 @@ main > section[data-hero="light"]{--h-bg:radial-gradient(900px 560px at 50% -10%
 @media (prefers-reduced-motion:reduce){
   [data-conv-msgs] > *{transition:none !important}
 }
+
+/* hover states lifted out of style-hover attributes */
+.home2-hv1:hover{background:#0B7A70;transform:translateY(-1px);color:#fff}

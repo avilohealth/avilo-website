@@ -55,6 +55,7 @@ To get a number for a specific clinic: https://avilo.com.au/demo
 - [About](https://avilo.com.au/about): Built by a physio who got tired of finding patient messages hours too late.
 - [Cliniko integration](https://avilo.com.au/cliniko): Avilo connects to Cliniko and books, reschedules and cancels straight into your diary.
 - [Contact](https://avilo.com.au/contact): Get in touch with the Avilo team in Sydney.
+- [Custom automations for clinics](https://avilo.com.au/custom-automations): Custom automations built around how your clinic runs. We audit your front desk, build what fits, and manage it every month.
 - [Book a demo](https://avilo.com.au/demo): Book a 30-minute demo and see Avilo working with your Cliniko clinic.
 - [AI receptionist and confirmations for chiro clinics](https://avilo.com.au/for/chiropractic): Avilo reads every reply to your Cliniko reminders in a busy chiropractic diary, lifts same-day reschedules to the top, and frees slots on a no. Free trial.
 - [AI receptionist and confirmations for osteo clinics](https://avilo.com.au/for/osteopathy): For owner-run osteopathy clinics with no reception. Avilo reads your Cliniko reminder replies, frees a cancelled hour as it happens and lists who to call.

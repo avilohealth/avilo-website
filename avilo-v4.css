@@ -297,3 +297,6 @@ label.ck-row{cursor:pointer}
   .ck-row b{font-size:13px}
   .ck-row span{font-size:12px}
 }
+
+/* hover states lifted out of style-hover attributes */
+.ft-hv1:hover{background:rgba(77,217,192,.14);border-color:#4DD9C0;color:#fff}
