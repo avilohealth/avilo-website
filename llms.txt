@@ -61,7 +61,7 @@ To get a number for a specific clinic: https://avilo.com.au/demo
 - [AI receptionist and confirmations for osteo clinics](https://avilo.com.au/for/osteopathy): For owner-run osteopathy clinics with no reception. Avilo reads your Cliniko reminder replies, frees a cancelled hour as it happens and lists who to call.
 - [AI receptionist and confirmations for physio clinics](https://avilo.com.au/for/physiotherapy): Avilo reads every reply to your Cliniko reminders across a course of treatment, frees the slot when a patient pulls out, and lists who to call. Free trial.
 - [AI receptionist and confirmations for podiatrists](https://avilo.com.au/for/podiatry): For podiatry clinics with recall cycles and regulars who phone rather than text. Avilo reads your Cliniko reminder replies and lists who to ring each morning.
-- [Avilo | AI receptionist for Cliniko clinics](https://avilo.com.au/): Avilo answers your clinic's texts and calls, books straight into Cliniko, and refills the gaps. Built in Sydney for allied health.
+- [Avilo | The AI assistant that keeps your diary full.](https://avilo.com.au/): Avilo answers your clinic's texts and calls, books straight into Cliniko, and refills the gaps. Built in Sydney for allied health.
 - [Learn](https://avilo.com.au/learn): Practical guides for a calmer front desk in allied health.
 - [Privacy Policy](https://avilo.com.au/privacy): How Avilo Health collects, uses, stores and protects clinic and patient information, under the Australian Privacy Principles. Includes our cookie policy.
 - [Security and patient data](https://avilo.com.au/security): Where Avilo stores patient data, who can see it, and what we never do with it. Australian hosting, encrypted in transit and at rest, never used to train models.

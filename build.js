@@ -163,7 +163,7 @@ for (const file of walk(PAGES)) {
     path: meta.path,
     canonical: SITE + meta.path,
     robots: meta.robots ? `<meta name="robots" content="${meta.robots}" />` : '',
-    og_image: meta.og_image || `${SITE}/brand/avilo_og.png`,
+    og_image: meta.og_image || `${SITE}/brand/avilo_og_v2.png`,
     og_type: meta.og_type || 'website',
     legacy_css: meta.legacy === 'yes'
       ? '<link rel="stylesheet" href="/avilo.css" />\n<link rel="stylesheet" href="/aether-blend.css" />\n<link rel="stylesheet" href="/components.css" />'
